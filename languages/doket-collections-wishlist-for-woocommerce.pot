@@ -1,0 +1,1635 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Doket - Collections Wishlist for WooCommerce\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-08 11:41+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: \n"
+"Language: \n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.8.10; wp-7.1.5; php-8.4.16\n"
+"X-Domain: doket-collections-wishlist-for-woocommerce"
+
+#: includes/templates/add-to-collection/add-to-collection-footer.php:30
+#: includes/templates/collection-edit/popups/item-details.php:64
+msgid " Adding..."
+msgstr ""
+
+#: includes/templates/collection-edit/popups/item-details.php:100
+msgid " Category"
+msgstr ""
+
+#: includes/templates/collection-item-listing/collection-item-listing.php:109
+#: includes/templates/collection-listing/collection-listing-content.php:84
+msgid " followers"
+msgstr ""
+
+#: includes/templates/collection-item-listing/collection-item-listing.php:161
+#: includes/templates/collection-listing/collection-listing.php:106
+msgid " Loading..."
+msgstr ""
+
+#: includes/templates/social-buttons/popup/email-share.php:54
+msgid " Sending..."
+msgstr ""
+
+#: includes/templates/collection-edit/collection-edit.php:24
+msgid " Updating..."
+msgstr ""
+
+#. 1: The {sender_name} template tag, 2: Collection label, singular, 3: The {site_name} template tag
+#: includes/admin/class-woo-cll-email-collection-share.php:41
+#, php-format
+msgid "%1$s has suggested you look at this %2$s from %3$s"
+msgstr ""
+
+#. 1: Sender name, 2: Collection label, singular, 3: Site name
+#: includes/templates/emails/collection-share.php:20
+#: includes/templates/emails/plain/collection-share.php:18
+#, php-format
+msgid "%1$s has suggested you look at this %2$s from %3$s:"
+msgstr ""
+
+#. %1$s: Collection label, singular
+#: includes/woo-cll-post-types.php:65
+#, php-format
+msgid "%1$s Item"
+msgstr ""
+
+#. %1$s: Collection label, singular
+#: includes/woo-cll-post-types.php:63 includes/woo-cll-post-types.php:85
+#, php-format
+msgid "%1$s Items"
+msgstr ""
+
+#. 1: Collection label, singular, 2: Collection title
+#: includes/templates/featured-collection-listing/featured-collection-listing-content.php:24
+#: includes/templates/featured-collection-listing/featured-collection-listing-content.php:33
+#: includes/templates/featured-collection-listing/featured-collection-listing-content.php:45
+#: includes/templates/featured-collection-listing/featured-collection-listing-content.php:72
+#: includes/templates/featured-collection-listing/featured-collection-listing-content.php:86
+#, php-format
+msgid "%1$s of products named %2$s"
+msgstr ""
+
+#. 1: Opening paragraph tag, 2: Collection label, singular, 3: Collection label, singular; in the next text, %s: Collection label, plural
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:421
+#, php-format
+msgid ""
+"%1$sAdd custom text for \"Add to %2$s\" button. Default is: Add to %3$s. "
+"Available template tag is :"
+msgstr ""
+
+#. 1: Opening paragraph tag, 2: Collection label, plural, 3: Collection label, singular, 4: Closing paragraph tag
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:290
+#, php-format
+msgid ""
+"%1$sEnter number of \"%2$s / %3$s\" items you want to display per page. "
+"Leave it empty for unlimited.%4$s"
+msgstr ""
+
+#. 1: Opening paragraph tag, 2: Collection label, plural (lowercase), 3: Opening strong tag, 4: Closing strong tag, 5: Closing paragraph tag
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:312
+#, php-format
+msgid ""
+"%1$sEnter number of %2$s you want to display on %3$s\"My Account page\"%4$s. "
+"Leave it empty for unlimited.%5$s"
+msgstr ""
+
+#. 1: Opening paragraph tag, 2: Collection label, plural (lowercase)
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:460
+#, php-format
+msgid ""
+"%1$sEnter the text which you want to display before add to %2$s button. "
+"Available template tag is :"
+msgstr ""
+
+#. 1: Opening paragraph tag, 2: Collection label, singular (lowercase)
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:431
+#, php-format
+msgid "%1$sHere you can select a \"add to %2$s\" button/link type."
+msgstr ""
+
+#. 1: Opening paragraph tag, 2: Collection label, singular (lowercase), 3: Closing paragraph tag
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:442
+#, php-format
+msgid ""
+"%1$sSelect an icon that you want to display next to the add to %2$s "
+"button/link.%3$s"
+msgstr ""
+
+#. 1: Opening paragraph tag, 2: Collection label, plural, 3: Collection label, singular, 4: Closing paragraph tag
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:299
+#, php-format
+msgid ""
+"%1$sSelect number of columns for \"%2$s listing / %3$s items\" page.%4$s"
+msgstr ""
+
+#. 1: Opening paragraph tag, 2: Collection label, plural, 3: HTML code markup, 4: Closing paragraph tag
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:569
+#, php-format
+msgid ""
+"%1$sSelect the page where users will view their %2$s. This page should "
+"include the %3$s shortcode.%4$s"
+msgstr ""
+
+#. 1: Opening paragraph tag, 2: Collection label, singular (lowercase), 3: Closing paragraph tag
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:399
+#, php-format
+msgid "%1$sThis controls the default sort order of the %2$s items.%3$s"
+msgstr ""
+
+#. 1: Opening paragraph tag, 2: Collection label, plural (lowercase), 3: Closing paragraph tag
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:378
+#, php-format
+msgid "%1$sThis controls the default sort order of the %2$s.%3$s"
+msgstr ""
+
+#. 1: Collection label, singular (lowercase), 2: Opening paragraph tag
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:322
+#, php-format
+msgid ""
+"%2$sEnter the %1$s sub title which you want to display on view %1$s page "
+"below the %1$s title. Available template tag are :"
+msgstr ""
+
+#. %s: Product min price
+#: includes/templates/featured-collection-listing/featured-collection-listing-content.php:81
+#, php-format
+msgid "%s - Up"
+msgstr ""
+
+#. %s: Collection label, singular
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:540
+#, php-format
+msgid "%s Author"
+msgstr ""
+
+#. %s: Number of columns
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:271
+#, php-format
+msgid "%s columns"
+msgstr ""
+
+#. %s: Collection label, singular
+#: includes/admin/class-woo-cll-admin.php:739
+#, php-format
+msgid "%s Count"
+msgstr ""
+
+#. %s: Collection label, singular
+#: includes/woo-cll-misc-functions.php:345
+#, php-format
+msgid "%s created successfully"
+msgstr ""
+
+#. %s: Stock quantity
+#: includes/woo-cll-template-functions.php:1207
+#, php-format
+msgid "%s In Stock"
+msgstr ""
+
+#. %s: Number of items
+#: includes/templates/featured-collection-listing/featured-collection-listing-content.php:80
+#, php-format
+msgid "%s items"
+msgstr ""
+
+#. %s: Collection label, plural
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:567
+#, php-format
+msgid "%s Page"
+msgstr ""
+
+#. %s: Collection label, singular
+#: includes/admin/class-woo-cll-email-collection-share.php:34
+#, php-format
+msgid "%s Share"
+msgstr ""
+
+#. %s: Collection label, singular
+#: includes/admin/class-woo-cll-email-collection-share.php:39
+#, php-format
+msgid "%s Share Notification"
+msgstr ""
+
+#. %s: Collection label, singular
+#: includes/admin/class-woo-cll-email-collection-share.php:36
+#, php-format
+msgid "%s Share Notification Email Template."
+msgstr ""
+
+#. %s: Collection label, singular
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:320
+#, php-format
+msgid "%s Sub Title Text"
+msgstr ""
+
+#. %s: Collection label, plural
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:510
+#, php-format
+msgid "%s Terminology & Endpoints"
+msgstr ""
+
+#. %s: Collection label, singular
+#: includes/templates/collection-edit/popups/collection-delete.php:33
+#, php-format
+msgid ""
+"(This will be permanent and you will not be able to view this %s again.)"
+msgstr ""
+
+#: includes/blocks/collections/index.php:114
+msgid "10"
+msgstr ""
+
+#: includes/class-woo-cll-model.php:955
+msgid "Action"
+msgstr ""
+
+#: includes/class-woo-cll-model.php:1062
+msgid "Actions"
+msgstr ""
+
+#: includes/admin/class-woo-cll-admin-meta.php:57
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:250
+#: includes/admin/forms/woo-cll-admin-add-product-popup.php:29
+#: includes/admin/forms/woo-cll-admin-popup.php:88
+msgid "Add"
+msgstr ""
+
+#: includes/admin/forms/woo-cll-admin-add-product-popup.php:19
+msgid "Add a Product"
+msgstr ""
+
+#. 1: Collection label, singular, 2: Collection label, singular; in the next text, %s: Collection label, plural
+#: includes/admin/forms/woo-cll-admin-popup.php:63
+#, php-format
+msgid ""
+"Add custom text for \"Add to %1$s\". Default is: Add to %2$s. Available "
+"template tag is :"
+msgstr ""
+
+#: includes/woo-cll-post-types.php:19 includes/woo-cll-post-types.php:66
+msgid "Add New"
+msgstr ""
+
+#. %1$s: Collection label, singular
+#: includes/woo-cll-post-types.php:21
+#, php-format
+msgid "Add New %1$s"
+msgstr ""
+
+#. %1$s: Collection label, singular
+#: includes/woo-cll-post-types.php:68
+#, php-format
+msgid "Add New %1$s Item"
+msgstr ""
+
+#: includes/class-woo-cll-model.php:1068
+msgid "Add Product"
+msgstr ""
+
+#: includes/admin/forms/woo-cll-admin-popup.php:19
+msgid "Add Shortcodes"
+msgstr ""
+
+#. %s: Collection label, singular
+#: includes/templates/add-to-collection/add-to-collection-header.php:19
+#, php-format
+msgid "Add this item to a %s"
+msgstr ""
+
+#. %s: Collection label, singular
+#: includes/woo-cll-misc-functions.php:888
+#: includes/admin/forms/woo-cll-admin-popup.php:32
+#: includes/templates/add-to-collection/add-to-collection-footer.php:27
+#, php-format
+msgid "Add to %s"
+msgstr ""
+
+#: includes/templates/collection-edit/popups/item-details.php:60
+msgid "Add to Cart"
+msgstr ""
+
+#: includes/blocks/collections/index.php:92
+msgid "Add to Collection"
+msgstr ""
+
+#: doket-collections-wishlist-for-woocommerce.php:261
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:191
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:424
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:425
+msgid "Add to Collections"
+msgstr ""
+
+#: includes/woo-cll-misc-functions.php:328
+msgid "Added successfully to your cart."
+msgstr ""
+
+#: includes/templates/add-to-collection/success-message/add-to-collection-success.php:22
+msgid "Added to"
+msgstr ""
+
+#: includes/admin/forms/woo-cll-admin-add-product-popup.php:31
+msgid "Adding..."
+msgstr ""
+
+#. %1$s: Collection label, singular
+#: includes/woo-cll-post-types.php:74
+#, php-format
+msgid "All %1$s Item"
+msgstr ""
+
+#: includes/templates/collection-edit/popups/collection-delete.php:31
+msgid "Are you sure want to"
+msgstr ""
+
+#: includes/admin/class-woo-cll-admin.php:135
+msgid "Author"
+msgstr ""
+
+#: includes/admin/class-woo-cll-admin-meta.php:58
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:251
+#: includes/admin/forms/woo-cll-admin-popup.php:89
+msgid "Bookmark"
+msgstr ""
+
+#: includes/admin/class-woo-cll-admin-meta.php:94
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:436
+#: includes/admin/forms/woo-cll-admin-popup.php:73
+msgid "Button"
+msgstr ""
+
+#: includes/admin/class-woo-cll-admin-meta.php:80
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:419
+msgid "Button / Link Text"
+msgstr ""
+
+#: includes/admin/class-woo-cll-admin-meta.php:90
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:429
+#: includes/admin/forms/woo-cll-admin-popup.php:68
+msgid "Button / Link Type"
+msgstr ""
+
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:451
+msgid "Button Preview"
+msgstr ""
+
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:411
+msgid "Button Settings"
+msgstr ""
+
+#: includes/admin/forms/woo-cll-admin-popup.php:59
+msgid "Button Text"
+msgstr ""
+
+#: includes/templates/collection-listing/collection-listing-content.php:31
+#: includes/templates/collection-listing/collection-listing.php:28
+msgid "by"
+msgstr ""
+
+#: includes/templates/add-to-collection/add-to-collection-footer.php:26
+#: includes/templates/collection-edit/collection-edit-content.php:65
+#: includes/templates/collection-edit/popups/collection-delete.php:38
+#: includes/templates/collection-edit/popups/cover-image.php:46
+msgid "Cancel"
+msgstr ""
+
+#. %s: Collection label, plural
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:582
+#, php-format
+msgid "Check this box if you want to allow Guest users to create their own %s."
+msgstr ""
+
+#. %s: Collection label, singular (lowercase)
+#: includes/admin/class-woo-cll-admin-meta.php:73
+#, php-format
+msgid ""
+"Check this box if you want to disable add to %s feature for this product."
+msgstr ""
+
+#. %s: Number of items per page
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:502
+#, php-format
+msgid ""
+"Check this box if you want to display \"Load More\" button after %s items "
+"per page."
+msgstr ""
+
+#. %s: Collection label, plural
+#: includes/admin/forms/woo-cll-admin-popup.php:151
+#, php-format
+msgid "Check this box if you want to display link for \"See All %s\"."
+msgstr ""
+
+#. %s: Collection label, plural
+#: includes/admin/forms/woo-cll-admin-popup.php:142
+#, php-format
+msgid "Check this box if you want to display total number of %s."
+msgstr ""
+
+#. %s: Collection label, singular
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:392
+#, php-format
+msgid ""
+"Check this box if you want to enable sorting options on %s item(s) listing "
+"page."
+msgstr ""
+
+#. %s: Collection label, plural (lowercase)
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:371
+#, php-format
+msgid ""
+"Check this box if you want to enable the sorting options on \"%s listing "
+"page\"."
+msgstr ""
+
+#. %s: Collection label, singular
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:337
+#, php-format
+msgid ""
+"Check this box if you want to enable tinyMCE editor for adding description "
+"field on edit %s page."
+msgstr ""
+
+#. 1: Collection label, plural, 2: Opening strong tag, 3: Closing strong tag
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:343
+#, php-format
+msgid ""
+"Check this box to display My %1$s on WooCommerce %2$s\"My Account page\"%3$s."
+msgstr ""
+
+#: includes/admin/class-woo-cll-email-collection-share.php:224
+msgid "Choose which format of email to send."
+msgstr ""
+
+#. %s: Collection label, singular
+#: includes/woo-cll-misc-functions.php:330
+#, php-format
+msgid "Click OK to delete product from this %s."
+msgstr ""
+
+#: includes/woo-cll-misc-functions.php:371
+msgid "Collection"
+msgstr ""
+
+#: includes/woo-cll-misc-functions.php:372
+msgid "Collections"
+msgstr ""
+
+#: includes/templates/collection-edit/popups/cover-image.php:49
+msgid "Confirm"
+msgstr ""
+
+#: includes/templates/add-to-collection/success-message/add-to-collection-success.php:45
+msgid "Continue Shopping"
+msgstr ""
+
+#: includes/woo-cll-social-functions.php:77
+#: includes/templates/social-buttons/copy-link.php:22
+msgid "Copy Link"
+msgstr ""
+
+#: includes/templates/add-to-collection/add-to-collection-content.php:62
+msgid "Create"
+msgstr ""
+
+#: includes/templates/collection-edit/collection-edit.php:32
+#: includes/templates/collection-item-listing/collection-item-listing.php:61
+msgid "Created by"
+msgstr ""
+
+#: includes/templates/add-to-collection/add-to-collection-content.php:65
+msgid "Creating..."
+msgstr ""
+
+#: includes/woo-cll-template-functions.php:398
+#: includes/woo-cll-template-functions.php:724
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:257
+msgid "Custom Ordering + Title ( ASC )"
+msgstr ""
+
+#: includes/woo-cll-template-functions.php:399
+#: includes/woo-cll-template-functions.php:725
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:258
+msgid "Custom Ordering + Title ( DESC )"
+msgstr ""
+
+#: includes/admin/class-woo-cll-admin.php:137
+msgid "Date"
+msgstr ""
+
+#: includes/woo-cll-template-functions.php:400
+#: includes/woo-cll-template-functions.php:726
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:259
+msgid "Date ( ASC )"
+msgstr ""
+
+#: includes/woo-cll-template-functions.php:401
+#: includes/woo-cll-template-functions.php:727
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:260
+msgid "Date ( DESC )"
+msgstr ""
+
+#: includes/admin/class-woo-cll-admin-meta.php:93
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:436
+#: includes/admin/forms/woo-cll-admin-popup.php:72
+msgid "Default"
+msgstr ""
+
+#. %s: Collection label, singular
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:397
+#, php-format
+msgid "Default %s Items Sorting"
+msgstr ""
+
+#. %s: Collection label, singular
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:376
+#, php-format
+msgid "Default %s Sorting"
+msgstr ""
+
+#: includes/templates/collection-item-listing/collection-item-listing.php:132
+#: includes/templates/collection-listing/collection-listing.php:74
+msgid "Default Sorting"
+msgstr ""
+
+#: includes/class-woo-cll-model.php:1037 includes/class-woo-cll-model.php:1064
+msgid "Delete"
+msgstr ""
+
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:490
+msgid "Delete Options"
+msgstr ""
+
+#. %s: Collection label, singular
+#: includes/templates/collection-edit/collection-edit.php:73
+#, php-format
+msgid "Delete this %s"
+msgstr ""
+
+#. %s: Collection label, singular
+#: includes/templates/collection-edit/popups/collection-delete.php:31
+#, php-format
+msgid "delete this %s?"
+msgstr ""
+
+#: includes/templates/collection-edit/popups/collection-delete.php:43
+msgid "Deleting..."
+msgstr ""
+
+#. %s: Collection label, singular
+#: includes/woo-cll-template-functions.php:661
+#, php-format
+msgid ""
+"Describe your %s. Say something about why it was created or why it is "
+"special."
+msgstr ""
+
+#. %s: Collection label, singular
+#: includes/templates/collection-edit/collection-edit.php:57
+#, php-format
+msgid ""
+"Describe your %s. Say something about why you created it or why it's special."
+msgstr ""
+
+#: includes/templates/collection-edit/popups/item-details.php:93
+msgid "Dimensions"
+msgstr ""
+
+#. %s: Collection label, plural
+#: includes/admin/forms/woo-cll-admin-popup.php:147
+#, php-format
+msgid "Display \"See All %s\" Link"
+msgstr ""
+
+#. %s: Collection label, singular
+#: includes/admin/forms/woo-cll-admin-popup.php:138
+#, php-format
+msgid "Display %s's Count"
+msgstr ""
+
+#. %s: Collection label, plural
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:341
+#, php-format
+msgid "Display My %s On"
+msgstr ""
+
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:146
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:281
+msgid "Display Settings"
+msgstr ""
+
+#. %s: Collection label, singular
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:458
+#, php-format
+msgid "Display Text Before %s Button"
+msgstr ""
+
+#: includes/admin/class-woo-cll-admin-meta.php:82
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:421
+#: includes/admin/forms/woo-cll-admin-popup.php:63
+#, php-format
+msgid "display the no of %s"
+msgstr ""
+
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:324
+msgid "display the no of items"
+msgstr ""
+
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:323
+msgid "display the total price"
+msgstr ""
+
+#. %s: Collection label, singular (lowercase)
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:462
+#, php-format
+msgid "displays the %s(s) title with comma separated."
+msgstr ""
+
+#: includes/admin/class-woo-cll-email-collection-share.php:209
+msgid "displays the name of the sender"
+msgstr ""
+
+#: includes/admin/class-woo-cll-email-collection-share.php:210
+msgid "displays the name of your site"
+msgstr ""
+
+#: includes/templates/collection-edit/popups/cover-image.php:38
+msgid "Do you want this image to be the cover?"
+msgstr ""
+
+#. Name of the plugin
+msgid "Doket - Collections Wishlist for WooCommerce"
+msgstr ""
+
+#. Description of the plugin
+msgid ""
+"Doket - Collections Wishlist for WooCommerce gives your customers the "
+"ability to gather and share products they like, want or recommend."
+msgstr ""
+
+#: doket-collections-wishlist-for-woocommerce.php:322
+msgid ""
+"Doket - Collections Wishlist for WooCommerce requires WooCommerce to be "
+"installed and active."
+msgstr ""
+
+#: includes/templates/collection-edit/collection-edit.php:25
+msgid "Done editing"
+msgstr ""
+
+#: includes/templates/collection-listing/collection-listing-content.php:102
+msgid "Edit"
+msgstr ""
+
+#. %1$s: Collection label, singular
+#: includes/woo-cll-post-types.php:23
+#, php-format
+msgid "Edit %1$s"
+msgstr ""
+
+#. %1$s: Collection label, singular
+#: includes/woo-cll-post-types.php:70
+#, php-format
+msgid "Edit %1$s Item"
+msgstr ""
+
+#. %s: Collection label, singular
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:529
+#: includes/templates/collection-item-listing/collection-item-listing.php:52
+#, php-format
+msgid "Edit %s"
+msgstr ""
+
+#: includes/admin/class-woo-cll-email-collection-share.php:215
+msgid "Email Heading"
+msgstr ""
+
+#: includes/admin/class-woo-cll-email-collection-share.php:222
+msgid "Email type"
+msgstr ""
+
+#. %s: Collection label, singular
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:578
+#, php-format
+msgid "Enable %s for Guest Users"
+msgstr ""
+
+#. %s: Collection label, singular
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:388
+#, php-format
+msgid "Enable %s item(s) Sorting"
+msgstr ""
+
+#. %s: Collection label, plural
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:367
+#, php-format
+msgid "Enable %s Sorting"
+msgstr ""
+
+#. %s: Collection label, plural
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:333
+#, php-format
+msgid "Enable Editor On %s"
+msgstr ""
+
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:498
+msgid "Enable Load More Button"
+msgstr ""
+
+#. %1$s: Collection label, singular
+#: includes/meta-boxes/class-woo-cll-meta-box.php:71
+#, php-format
+msgid "Enable this %1$s as featured %1$s."
+msgstr ""
+
+#: includes/admin/class-woo-cll-email-collection-share.php:200
+msgid "Enable this email notification"
+msgstr ""
+
+#: includes/admin/class-woo-cll-email-collection-share.php:198
+msgid "Enable/Disable"
+msgstr ""
+
+#. %s: Collection label, singular
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:542
+#, php-format
+msgid "Endpoint for the %s -> Author page, Default is: collection-author."
+msgstr ""
+
+#. %s: Collection label, singular
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:531
+#, php-format
+msgid "Endpoint for the %s -> Edit page, Default is: edit-collection."
+msgstr ""
+
+#. %s: Collection label, singular
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:520
+#, php-format
+msgid "Endpoint for the %s -> View page, Default is: view-collection."
+msgstr ""
+
+#: includes/class-woo-cll-model.php:164
+#: includes/templates/add-to-collection/add-to-collection-content.php:80
+#: includes/templates/add-to-collection/add-to-collection-content.php:80
+#: includes/templates/add-to-collection/add-to-collection-content.php:80
+msgid "Enter a description. Say why you chose this item or why you love it."
+msgstr ""
+
+#. %s: Collection label, singular
+#: includes/admin/forms/woo-cll-admin-popup.php:117
+#, php-format
+msgid "Enter a number of %s you want to display."
+msgstr ""
+
+#. %s: Collection label, singular
+#: includes/admin/forms/woo-cll-admin-popup.php:108
+#, php-format
+msgid "Enter Featured %s Title."
+msgstr ""
+
+#. %s: Collection label, singular
+#: includes/admin/forms/woo-cll-admin-popup.php:133
+#, php-format
+msgid "Enter My %s Title."
+msgstr ""
+
+#: includes/class-woo-cll-public.php:815
+msgid "Error"
+msgstr ""
+
+#: includes/class-woo-cll-public.php:498 includes/class-woo-cll-public.php:631
+#: includes/class-woo-cll-public.php:730 includes/class-woo-cll-public.php:882
+#: includes/woo-cll-misc-functions.php:1543
+msgid "error"
+msgstr ""
+
+#. %1$s: Collection label, singular
+#: includes/templates/collection-edit/collection-edit.php:21
+#, php-format
+msgid "Explore %1$s: My %1$s"
+msgstr ""
+
+#: includes/woo-cll-social-functions.php:38
+msgid "Facebook"
+msgstr ""
+
+#. %s: Collection label, plural
+#. %s: Collection label, singular
+#: includes/class-woo-cll-shortcodes.php:416
+#: includes/meta-boxes/class-woo-cll-meta-box.php:40
+#: includes/admin/forms/woo-cll-admin-popup.php:34
+#, php-format
+msgid "Featured %s"
+msgstr ""
+
+#. %s: Collection label, singular
+#: includes/admin/forms/woo-cll-admin-popup.php:104
+#, php-format
+msgid "Featured %s Title"
+msgstr ""
+
+#: includes/meta-boxes/class-woo-cll-meta-box.php:66
+msgid "Featured ?"
+msgstr ""
+
+#: includes/blocks/collections/index.php:110
+msgid "Featured Collections"
+msgstr ""
+
+#: includes/admin/class-woo-cll-admin.php:133
+msgid "Featured?"
+msgstr ""
+
+#: includes/templates/social-buttons/popup/email-share.php:38
+msgid "Friend's Email Address"
+msgstr ""
+
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:145
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:560
+msgid "General Settings"
+msgstr ""
+
+#. %s: Collection label, singular
+#: includes/class-woo-cll-public.php:299 includes/class-woo-cll-scripts.php:175
+#: includes/templates/add-to-collection/add-to-collection-content.php:25
+#, php-format
+msgid "Give your %s title."
+msgstr ""
+
+#: includes/admin/class-woo-cll-admin-meta.php:53
+#: includes/admin/class-woo-cll-admin-meta.php:92
+msgid "Global Settings"
+msgstr ""
+
+#: includes/templates/social-buttons/popup/email-share-success.php:26
+msgid "Great, i'm done"
+msgstr ""
+
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:297
+msgid "Grid Column"
+msgstr ""
+
+#: includes/admin/class-woo-cll-admin-meta.php:59
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:252
+#: includes/admin/forms/woo-cll-admin-popup.php:90
+msgid "Heart"
+msgstr ""
+
+#. %s: Collection label, singular (lowercase)
+#: includes/admin/class-woo-cll-admin-meta.php:98
+#, php-format
+msgid "Here you can override add to %s button/link type for this product."
+msgstr ""
+
+#. %s: Collection label, singular; in the next text, %s: Collection label, plural
+#: includes/admin/class-woo-cll-admin-meta.php:82
+#, php-format
+msgid ""
+"Here you can override the Add to %s button text for this product. Available "
+"template tag is :"
+msgstr ""
+
+#. %s: Collection label, singular
+#: includes/admin/forms/woo-cll-admin-popup.php:76
+#, php-format
+msgid "Here you can select \"add to %s\" button/link type."
+msgstr ""
+
+#. %s: Collection label, singular (lowercase)
+#: includes/admin/forms/woo-cll-admin-popup.php:54
+#, php-format
+msgid "Here you can select product which you want to add to %s."
+msgstr ""
+
+#: includes/templates/emails/collection-share.php:16
+#: includes/templates/emails/plain/collection-share.php:15
+msgid "Hi!"
+msgstr ""
+
+#. %s: Collection label, singular
+#: includes/admin/class-woo-cll-admin-meta.php:69
+#, php-format
+msgid "Hide %s Button"
+msgstr ""
+
+#: includes/admin/class-woo-cll-email-collection-share.php:229
+msgid "HTML"
+msgstr ""
+
+#. Author URI of the plugin
+msgid "https://wpwebelite.com"
+msgstr ""
+
+#. URI of the plugin
+msgid ""
+"https://www.wpwebelite.com/product/docket-woocommerce-collections-wishlist-"
+"watchlist/"
+msgstr ""
+
+#: includes/admin/class-woo-cll-admin-meta.php:105
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:440
+#: includes/admin/forms/woo-cll-admin-popup.php:81
+msgid "Icon"
+msgstr ""
+
+#. %s: Collection label, plural
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:494
+#, php-format
+msgid ""
+"If you don't want to use the %s Plugin on your site anymore, you can check "
+"this setting. This makes sure, that all the settings and tables are being "
+"deleted from the database when you delete the plugin."
+msgstr ""
+
+#: includes/class-woo-cll-model.php:950
+msgid "Image"
+msgstr ""
+
+#: includes/admin/forms/woo-cll-admin-popup.php:159
+msgid "Insert Shortcode"
+msgstr ""
+
+#: includes/class-woo-cll-model.php:951
+msgid "Item"
+msgstr ""
+
+#: includes/templates/collection-listing/collection-listing-content.php:58
+msgid "item"
+msgstr ""
+
+#: includes/templates/collection-edit/popups/item-details.php:24
+msgid "Item Not Availble"
+msgstr ""
+
+#: includes/templates/collection-edit/collection-edit.php:68
+#: includes/templates/collection-item-listing/collection-item-listing.php:101
+msgid "items"
+msgstr ""
+
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:288
+msgid "Items Per Page"
+msgstr ""
+
+#: includes/templates/collection-edit/collection-edit.php:44
+#: includes/templates/collection-edit/collection-edit.php:79
+#: includes/templates/collection-item-listing/collection-item-listing.php:73
+#: includes/templates/collection-item-listing/collection-item-listing.php:119
+msgid "Last updated: "
+msgstr ""
+
+#: includes/admin/class-woo-cll-admin-meta.php:95
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:436
+#: includes/admin/forms/woo-cll-admin-popup.php:74
+msgid "Link"
+msgstr ""
+
+#: includes/class-woo-cll-scripts.php:248
+msgid "Link copied!"
+msgstr ""
+
+#: includes/templates/collection-item-listing/collection-item-listing.php:158
+#: includes/templates/collection-listing/collection-listing.php:103
+msgid "Load More"
+msgstr ""
+
+#. %s: Collection label, singular
+#: includes/admin/class-woo-cll-admin.php:163
+#, php-format
+msgid "Make a preview for this %s"
+msgstr ""
+
+#: includes/templates/collection-edit/collection-edit-content.php:71
+msgid "Make cover image"
+msgstr ""
+
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:147
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:483
+msgid "Misc Settings"
+msgstr ""
+
+#: includes/templates/collection-edit/popups/item-details.php:55
+msgid "More details"
+msgstr ""
+
+#. %s: Collection label, singular
+#. %s: Collection label, plural
+#: includes/class-woo-cll-public.php:1004
+#: includes/class-woo-cll-public.php:1213
+#: includes/admin/forms/woo-cll-admin-popup.php:35
+#: includes/templates/collection-listing/collection-listing.php:39
+#, php-format
+msgid "My %s"
+msgstr ""
+
+#. %s: Collection label, plural
+#: includes/admin/forms/woo-cll-admin-popup.php:129
+#, php-format
+msgid "My %s Title"
+msgstr ""
+
+#: includes/blocks/collections/index.php:120
+msgid "My Collections"
+msgstr ""
+
+#: includes/woo-cll-template-functions.php:1212
+msgid "N/A"
+msgstr ""
+
+#. %1$s: Collection label, singular
+#: includes/woo-cll-post-types.php:25
+#, php-format
+msgid "New %1$s"
+msgstr ""
+
+#. %1$s: Collection label, singular
+#: includes/woo-cll-post-types.php:72
+#, php-format
+msgid "New %1$s Item"
+msgstr ""
+
+#. %1$s: Collection label, singular
+#: includes/woo-cll-post-types.php:32
+#, php-format
+msgid "No %1$s found"
+msgstr ""
+
+#. %1$s: Collection label, singular
+#: includes/woo-cll-post-types.php:34
+#, php-format
+msgid "No %1$s found in Trash"
+msgstr ""
+
+#. %1$s: Collection label, singular
+#: includes/woo-cll-post-types.php:80
+#, php-format
+msgid "No %1$s Items found"
+msgstr ""
+
+#. %1$s: Collection label, singular
+#: includes/woo-cll-post-types.php:82
+#, php-format
+msgid "No %1$s Items found in Trash"
+msgstr ""
+
+#. %s: Collection label, singular
+#: includes/woo-cll-misc-functions.php:311
+#, php-format
+msgid "No %s Item Found."
+msgstr ""
+
+#. %s: Collection label, singular (lowercase)
+#: includes/woo-cll-misc-functions.php:304
+#, php-format
+msgid "No more %s items to load."
+msgstr ""
+
+#. %s: Collection label, plural (lowercase)
+#: includes/woo-cll-misc-functions.php:302
+#, php-format
+msgid "No more %s to load."
+msgstr ""
+
+#: includes/admin/class-woo-cll-admin-meta.php:54
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:247
+#: includes/admin/forms/woo-cll-admin-popup.php:85
+msgid "None"
+msgstr ""
+
+#: includes/templates/collection-item-listing/collection-item-listing-loop-content.php:37
+msgid "Nothing here yet, how about adding some products?"
+msgstr ""
+
+#. %s: Collection label, plural
+#: includes/admin/forms/woo-cll-admin-popup.php:113
+#, php-format
+msgid "Number of %s"
+msgstr ""
+
+#. %s: Collection label, plural
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:310
+#, php-format
+msgid "Number of My %s"
+msgstr ""
+
+#: includes/templates/social-buttons/popup/email-share.php:45
+msgid "optional"
+msgstr ""
+
+#. %s: Collection label, singular (lowercase)
+#: includes/admin/class-woo-cll-admin-meta.php:108
+#, php-format
+msgid ""
+"Override the icon to show next to the add to %s button/link for this product."
+msgstr ""
+
+#: includes/woo-cll-social-functions.php:63
+msgid "Pinterest"
+msgstr ""
+
+#: includes/admin/class-woo-cll-email-collection-share.php:228
+msgid "Plain text"
+msgstr ""
+
+#: includes/woo-cll-misc-functions.php:321
+msgid "Please enter a valid email address."
+msgstr ""
+
+#: includes/templates/social-buttons/popup/email-share.php:41
+msgid "Please enter one or more email addresses"
+msgstr ""
+
+#: includes/woo-cll-misc-functions.php:322
+msgid "Please enter one or more email addresses."
+msgstr ""
+
+#. %s: Collection label, singular (lowercase)
+#: includes/woo-cll-misc-functions.php:317
+#, php-format
+msgid "Please enter title of the %s."
+msgstr ""
+
+#. %s: Collection label, singular (lowercase)
+#: includes/woo-cll-misc-functions.php:315
+#, php-format
+msgid "Please enter valid title of the %s."
+msgstr ""
+
+#: includes/templates/social-buttons/popup/email-share.php:35
+msgid "Please enter your email address"
+msgstr ""
+
+#: includes/woo-cll-misc-functions.php:320
+msgid "Please enter your email address."
+msgstr ""
+
+#: includes/templates/social-buttons/popup/email-share.php:31
+msgid "Please enter your name"
+msgstr ""
+
+#: includes/templates/add-to-collection/add-to-collection-content.php:44
+msgid "Please Select"
+msgstr ""
+
+#. %s: Collection label, singular (lowercase)
+#: includes/woo-cll-misc-functions.php:319
+#, php-format
+msgid "Please select any %s to add product."
+msgstr ""
+
+#. %s: Collection label, singular (lowercase)
+#: includes/woo-cll-misc-functions.php:349
+#, php-format
+msgid "Please select any product to add product to this %s."
+msgstr ""
+
+#. %s: Collection label, singular (lowercase)
+#: includes/woo-cll-misc-functions.php:353
+#, php-format
+msgid ""
+"Please select some product options before adding this product to your %s."
+msgstr ""
+
+#: includes/woo-cll-misc-functions.php:326
+msgid "Please wait a minute before sharing again."
+msgstr ""
+
+#: includes/admin/class-woo-cll-admin-meta.php:56
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:249
+#: includes/admin/forms/woo-cll-admin-popup.php:87
+msgid "Present"
+msgstr ""
+
+#: includes/class-woo-cll-scripts.php:249
+msgid "Press Ctrl+C to copy"
+msgstr ""
+
+#. %s: Collection label, singular (lowercase)
+#: includes/woo-cll-misc-functions.php:351
+#, php-format
+msgid "Product added successfully to %s."
+msgstr ""
+
+#. %s: Collection label, singular (lowercase)
+#: includes/woo-cll-misc-functions.php:341
+#, php-format
+msgid "Product already added to this %s"
+msgstr ""
+
+#: includes/admin/class-woo-cll-admin.php:132
+#: includes/meta-boxes/class-woo-cll-meta-box.php:36
+msgid "Products"
+msgstr ""
+
+#: includes/woo-cll-template-functions.php:497
+msgid "Public - visible to everyone"
+msgstr ""
+
+#: includes/templates/collection-edit/collection-edit-content.php:66
+msgid "Remove"
+msgstr ""
+
+#. 1: Sender name, 2: HTML link markup
+#. 1: Sender name, 2: Sender email address
+#: includes/templates/emails/collection-share.php:27
+#: includes/templates/emails/plain/collection-share.php:26
+#, php-format
+msgid "Reply to %1$s by emailing %2$s"
+msgstr ""
+
+#: includes/class-woo-cll-model.php:1063
+msgid "Save"
+msgstr ""
+
+#: includes/woo-cll-misc-functions.php:347
+msgid "Save Successfully."
+msgstr ""
+
+#. %s: Collection label, singular
+#: includes/templates/collection-edit/collection-edit-content.php:54
+#: includes/templates/collection-item-listing/collection-item-listing-content.php:73
+#, php-format
+msgid "Save, organize and share what you love by adding this to a %s."
+msgstr ""
+
+#: includes/templates/collection-edit/collection-edit-content.php:37
+msgid "Say something about this item"
+msgstr ""
+
+#. %1$s: Collection label, singular
+#: includes/woo-cll-post-types.php:30
+#, php-format
+msgid "Search %1$s"
+msgstr ""
+
+#. %1$s: Collection label, singular
+#: includes/woo-cll-post-types.php:78
+#, php-format
+msgid "Search %1$s Item"
+msgstr ""
+
+#: includes/admin/forms/woo-cll-admin-add-product-popup.php:24
+#: includes/admin/forms/woo-cll-admin-popup.php:53
+msgid "Search for a product&hellip;"
+msgstr ""
+
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:359
+msgid "Searching & Sorting Settings"
+msgstr ""
+
+#. %s: Collection label, plural
+#: includes/templates/collection-listing/collection-listing.php:58
+#, php-format
+msgid "See All %s"
+msgstr ""
+
+#: includes/admin/forms/woo-cll-admin-popup.php:48
+msgid "Select a Product"
+msgstr ""
+
+#: includes/admin/forms/woo-cll-admin-popup.php:22
+#: includes/admin/forms/woo-cll-admin-popup.php:28
+msgid "Select a Shortcode"
+msgstr ""
+
+#. %s: Collection label, singular
+#: includes/admin/forms/woo-cll-admin-popup.php:92
+#, php-format
+msgid ""
+"Select an icon that you want to display next to the add to %s button/link."
+msgstr ""
+
+#: includes/templates/social-buttons/popup/email-share.php:53
+msgid "Send Now"
+msgstr ""
+
+#: doket-collections-wishlist-for-woocommerce.php:300
+msgid "Settings"
+msgstr ""
+
+#. %s: Network name
+#: includes/templates/social-buttons/share-button.php:31
+#, php-format
+msgid "Share on %s"
+msgstr ""
+
+#. %s: Collection label, singular
+#: includes/templates/social-buttons/popup/email-share.php:23
+#, php-format
+msgid "Share This %s"
+msgstr ""
+
+#: includes/woo-cll-social-functions.php:71
+msgid "Share Via Email"
+msgstr ""
+
+#: includes/templates/social-buttons/email.php:20
+#: includes/templates/social-buttons/email.php:22
+msgid "Share via Email"
+msgstr ""
+
+#: includes/templates/featured-collection-listing/featured-collection-listing-content.php:31
+#: includes/templates/featured-collection-listing/featured-collection-listing-content.php:34
+#: includes/templates/featured-collection-listing/featured-collection-listing-content.php:84
+#: includes/templates/featured-collection-listing/featured-collection-listing-content.php:87
+msgid "Shop now"
+msgstr ""
+
+#: includes/templates/collection-edit/popups/item-details.php:80
+msgid "SKU"
+msgstr ""
+
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:610
+msgid "Social Options"
+msgstr ""
+
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:637
+msgid "Social Settings"
+msgstr ""
+
+#: includes/woo-cll-misc-functions.php:346
+msgid "Something wrong, try again."
+msgstr ""
+
+#. %s: Collection label, singular
+#: includes/woo-cll-misc-functions.php:306
+#, php-format
+msgid "Sorry, No %s Found."
+msgstr ""
+
+#. %s: Collection label, singular (lowercase)
+#: includes/woo-cll-misc-functions.php:334
+#, php-format
+msgid "Sorry, This %s is no longer available."
+msgstr ""
+
+#: includes/woo-cll-misc-functions.php:327
+msgid "Sorry, this cannot be shared by email."
+msgstr ""
+
+#: includes/woo-cll-misc-functions.php:335
+msgid "Sorry, This user is no longer available."
+msgstr ""
+
+#. %1$s: Collection label, singular (lowercase)
+#: includes/woo-cll-misc-functions.php:343
+#, php-format
+msgid ""
+"Sorry, you already have a %1$s with that name. Choose another name, or add "
+"this item to your existing %1$s."
+msgstr ""
+
+#. %s: Collection label, singular (lowercase)
+#: includes/woo-cll-misc-functions.php:300
+#, php-format
+msgid "Sorry, you can't add this product to %s."
+msgstr ""
+
+#. %s: Collection label, singular (lowercase)
+#: includes/woo-cll-misc-functions.php:339
+#, php-format
+msgid "Sorry, you don't have access to add items in this %s."
+msgstr ""
+
+#. %s: Collection label, singular (lowercase)
+#: includes/woo-cll-misc-functions.php:337
+#, php-format
+msgid "Sorry, you don't have access to edit this %s items."
+msgstr ""
+
+#: includes/woo-cll-misc-functions.php:307
+msgid "Sorry, you need to be logged in to access this page."
+msgstr ""
+
+#. %s: Collection label, singular (lowercase)
+#: includes/woo-cll-misc-functions.php:296
+#, php-format
+msgid "Sorry, you need to be logged in to edit %s items."
+msgstr ""
+
+#. %s: Collection label, singular (lowercase)
+#: includes/woo-cll-misc-functions.php:332
+#, php-format
+msgid "Sorry, you need to pass %s id in URL."
+msgstr ""
+
+#. %s: Collection label, plural
+#: includes/admin/class-woo-cll-admin.php:597
+#, php-format
+msgid "Sort %s"
+msgstr ""
+
+#: includes/admin/class-woo-cll-admin-meta.php:55
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:248
+#: includes/admin/forms/woo-cll-admin-popup.php:86
+msgid "Star"
+msgstr ""
+
+#: includes/admin/class-woo-cll-email-collection-share.php:204
+msgid "Subject"
+msgstr ""
+
+#: includes/class-woo-cll-public.php:141 includes/class-woo-cll-public.php:255
+#: includes/class-woo-cll-public.php:437 includes/class-woo-cll-public.php:488
+#: includes/class-woo-cll-public.php:540 includes/class-woo-cll-public.php:622
+#: includes/class-woo-cll-public.php:720 includes/class-woo-cll-public.php:807
+#: includes/class-woo-cll-public.php:877
+msgid "Success"
+msgstr ""
+
+#: includes/templates/social-buttons/popup/email-share-success.php:23
+msgid "Successfully shared."
+msgstr ""
+
+#: includes/templates/collection-edit/popups/item-details.php:107
+msgid "Tags"
+msgstr ""
+
+#. %s: Collection label, singular
+#. %s: Collection label, singular (lowercase)
+#: includes/class-woo-cll-model.php:1046
+#: includes/woo-cll-misc-functions.php:313
+#, php-format
+msgid "There is no products for this %s."
+msgstr ""
+
+#. %s: Collection label, singular
+#: includes/woo-cll-template-functions.php:505
+#, php-format
+msgid "This %s is private - only you can see it."
+msgstr ""
+
+#: includes/admin/class-woo-cll-email-collection-share.php:217
+msgid ""
+"This controls the main heading contained within the email notification. "
+"Leave blank to use the default heading:"
+msgstr ""
+
+#. %1$s: Collection label, singular
+#: includes/admin/class-woo-cll-email-collection-share.php:208
+#, php-format
+msgid ""
+"This is the subject of the email that will be sent to the shared recipient "
+"of the selected %1$s when %1$s share vie email. Available template tags for "
+"subject fields are :"
+msgstr ""
+
+#. %s: Collection label, singular
+#: includes/templates/collection-edit/collection-edit-content.php:60
+#, php-format
+msgid "This item has been removed from your %s."
+msgstr ""
+
+#. %1$s: Collection label, singular
+#: includes/templates/collection-edit/popups/cover-image.php:40
+#, php-format
+msgid ""
+"This will become the first image in your %1$s and will represent your %1$s "
+"in your profile."
+msgstr ""
+
+#: includes/admin/class-woo-cll-admin.php:131
+msgid "Title"
+msgstr ""
+
+#: includes/woo-cll-template-functions.php:402
+#: includes/woo-cll-template-functions.php:728
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:261
+msgid "Title ( ASC )"
+msgstr ""
+
+#: includes/woo-cll-template-functions.php:403
+#: includes/woo-cll-template-functions.php:729
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:262
+msgid "Title ( DESC )"
+msgstr ""
+
+#. %d: Maximum number of email addresses
+#: includes/templates/social-buttons/popup/email-share.php:39
+msgid ""
+"To send to multiple email addresses (up to %d), separate each email with a "
+"comma"
+msgstr ""
+
+#: includes/class-woo-cll-model.php:952
+#: includes/admin/class-woo-cll-admin.php:136
+msgid "Total"
+msgstr ""
+
+#: includes/templates/collection-edit/popups/cover-image.php:53
+msgid "Updating..."
+msgstr ""
+
+#: includes/admin/class-woo-cll-admin.php:164
+msgid "View"
+msgstr ""
+
+#. %1$s: Collection label, singular
+#: includes/woo-cll-post-types.php:28
+#, php-format
+msgid "View %1$s"
+msgstr ""
+
+#. %1$s: Collection label, singular
+#: includes/woo-cll-post-types.php:76
+#, php-format
+msgid "View %1$s Item"
+msgstr ""
+
+#. %s: Collection label, singular
+#: includes/admin/class-woo-cll-admin-settings-tabs.php:518
+#, php-format
+msgid "View %s"
+msgstr ""
+
+#: includes/templates/collection-edit/popups/item-details.php:66
+msgid "View Cart"
+msgstr ""
+
+#. %s: Collection label, singular
+#: includes/templates/collection-edit/collection-edit-content.php:63
+#, php-format
+msgid "Want to remove this item from your %s?"
+msgstr ""
+
+#: includes/templates/collection-edit/popups/item-details.php:86
+msgid "Weight"
+msgstr ""
+
+#: includes/woo-cll-social-functions.php:54
+msgid "WhatsApp"
+msgstr ""
+
+#. Author of the plugin
+msgid "WPWeb"
+msgstr ""
+
+#: includes/woo-cll-social-functions.php:46
+msgid "X (Twitter)"
+msgstr ""
+
+#: includes/templates/collection-edit/popups/collection-delete.php:40
+msgid "Yes, Delete"
+msgstr ""
+
+#. 1: Collection label, plural (lowercase), 2: Collection label, plural (lowercase)
+#: doket-collections-wishlist-for-woocommerce.php:272
+#, php-format
+msgid "you already have added this in below %1$s: {%2$s}"
+msgstr ""
+
+#. %d: Maximum number of email addresses
+#: includes/woo-cll-misc-functions.php:325
+msgid "You can share with a maximum of %d email addresses at a time."
+msgstr ""
+
+#. %s: Collection label, plural
+#: includes/woo-cll-misc-functions.php:309
+#, php-format
+msgid "You currently have no %s."
+msgstr ""
+
+#. %s: Collection label, singular
+#: includes/templates/collection-edit/collection-edit.php:98
+#, php-format
+msgid "You dont have any %s Items."
+msgstr ""
+
+#: includes/woo-cll-misc-functions.php:323
+msgid "You must enter a valid email, or comma separate multiple emails."
+msgstr ""
+
+#. %s: Collection label, singular (lowercase)
+#: includes/woo-cll-misc-functions.php:298
+#, php-format
+msgid "You need to be logged in to your account to create a %s"
+msgstr ""
+
+#: includes/templates/collection-edit/popups/item-details.php:43
+msgid "You save"
+msgstr ""
+
+#. %s: Collection label, plural
+#: includes/templates/add-to-collection/add-to-collection-footer.php:23
+#, php-format
+msgid "Your %s will be public on your profile."
+msgstr ""
+
+#: includes/templates/social-buttons/popup/email-share.php:33
+msgid "Your Email Address"
+msgstr ""
+
+#: includes/templates/social-buttons/popup/email-share.php:44
+msgid "Your Message"
+msgstr ""
+
+#: includes/templates/social-buttons/popup/email-share.php:29
+msgid "Your Name"
+msgstr ""

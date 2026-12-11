@@ -1,0 +1,8 @@
+.post-type-product #name{width:20%;}
+.post-type-product #coll_count{width:66px;}
+form#woocl_add_to_collection span.description{
+	display: block;
+	margin-top: 6px;
+}
+
+

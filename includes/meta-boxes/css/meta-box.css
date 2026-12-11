@@ -1,0 +1,64 @@
+
+/* meta box css */
+.woo_cll_products_disc {
+	width: 100%;
+}
+.woo_cll_products_disc .woo_cll_product_total td {
+	font-weight: bold;
+}
+.woocl-featured-wrapper th.woocl-label-box {
+    width: 72px;
+}
+.woo_cll_products_disc dt {
+    display: inline-block;
+    float: left;
+    font-weight: bold;
+}
+.woo_cll_products_disc img {
+    height: 35px;
+    width: 35px;
+}
+#woo_cll_products_meta .inside {
+  margin: 0;
+  padding: 0;
+}
+.woo_cll_products_disc td {
+  padding: 8px;
+}
+.woo_cll_products_disc tfoot td {
+  border-top: 10px solid #f8f8f8;
+}
+.woo_cll_products_disc tr:last-child td {
+  border-bottom: 1px solid #dfdfdf;
+}
+.woo_cll_add_product {
+  float: right;
+}
+.woo_cll_hide {
+	display: none;
+}
+.woo_cll_add_product_wrap img {
+  height: auto;
+  width: auto;
+}
+.woo_cll_msg_info {
+  margin-top: 5px;
+}
+.woocl-error {
+  color: red;
+}
+.woocl-success {
+  color: green;
+}
+.woocl-clearfix:before {
+    content: "";
+    display: table;
+}
+.woocl-clearfix:after {
+    clear: both;
+    content: "";
+    display: table;
+}
+#woo_cll_add_product_wrap {
+  margin-top: 20px;
+}

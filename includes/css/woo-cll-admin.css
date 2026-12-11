@@ -1,0 +1,304 @@
+/* Preview button start */
+#woo_cll_add_to_collection_btn_preview {
+	background-color: white; 
+}
+.woo-cll-add-coll-btn.disable {
+    opacity: 0.5;
+}
+.woo-cll-add-coll-btn.disable a.show_dropbox {
+    cursor: not-allowed;
+}
+.woocl-add-to-cart {
+	float: left;
+}
+.woo_cll_add_cart_loader {
+	display: none;
+	float: left;
+	margin-left: 6px
+}
+#woo-cll-create-msg {
+	clear: both;
+	display: none;
+	line-height: 1.2;
+	margin-top: 2px;
+	font-size: 14px;
+}
+#woo-cll-addtocoll {
+	float: none;
+}
+#woo_cll_popup_loader {
+	display: none;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+}
+.woocl-inner-loader {
+	height: 445px;
+	width: 20px;
+	margin: 0px auto;
+}
+.woocl-button {
+	-moz-user-select: none;
+	background-image: none;
+	border: 2px solid #e4e4e4 !important;
+	color: #777;
+	border-radius: 4px;
+	cursor: pointer;
+	display: inline-block;
+	font-size: 14px;
+	font-weight: 400;
+	line-height: 1.42857;
+	outline: 0 none;
+	padding: 6px 12px;
+	text-align: center;
+	vertical-align: middle;
+	text-shadow: none;
+	word-wrap: break-word;
+	max-width: 180px;
+	text-decoration: none !important;
+}
+.woocl-button:hover {
+	color: #999999;
+}
+i.fa + .woocl-btn-label {
+	padding-left: 5px;
+}
+a.show_dropbox:link, a.show_dropbox:active, a.show_dropbox:visited, a.show_dropbox:hover {
+	text-decoration:none;
+}
+#woo_cll_add_to_collection_btn_preview a.button {
+	font-size: 100%;
+	margin: 0;
+	line-height: 1;
+	cursor: pointer;
+	position: relative;
+	text-decoration: none;
+	overflow: visible;
+	padding: .618em 1em;
+	font-weight: 700;
+	border-radius: 3px;
+	left: auto;
+	color: #515151;
+	background-color: #ebe9eb;
+	border: 0;
+	white-space: nowrap;
+	display: inline-block;
+	background-image: none;
+	-webkit-box-shadow: none;
+	box-shadow: none;
+	text-shadow: none;
+}
+#woo_cll_add_to_collection_btn_preview a.button:hover {
+    background-color:#dad8da;
+    text-decoration:none;
+    background-image:none;
+    color:#515151
+}
+/* Preview button end */
+/********** CSS for Shortcode Popup ***********/
+.woo-cll-popup-content, .woo-cll-addpop-content {
+    margin: 0 auto 10px;
+    min-height: 450px;
+    display: none;
+	border: 1px solid #555555;
+	top: 60px;
+	text-align: left;
+	left: 17%;
+	width: 800px;
+	background: none repeat scroll 0 0 #FFFFFF;
+	z-index:100100; /* above the Gutenberg modal (100000) */
+	overflow: auto;
+	font: 12px "Lucida Grande",Verdana,Arial,sans-serif;
+	box-shadow: 0 4px 30px #000000;
+	color: #000000;	
+}
+.woo-cll-popup-content {
+	position: absolute;
+}
+.woo-cll-addpop-content {
+	position: fixed;
+}
+.woo-cll-addpop-content {
+  left: 30%;
+  min-height: auto;
+  top: 45%;
+  width: 450px;
+}
+.woo-cll-popup-content .description {
+	margin-left: 0px !important
+}
+.woo-cll-popup-content .label-description {
+	display:block;
+	margin-top: 7px;
+}
+.woo-cll-popup-overlay {
+	display: none;
+	background-color: #000000;
+    height: 100%;
+    left: 0;
+    opacity: 0.75;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 100090;
+}
+.woo-cll-popup-header-title {
+    float: left;
+    padding: 6px 10px 0;
+}
+.woo-cll-popup-close {
+ 	float: right;
+    padding: 6px 10px 0;
+    text-align: right;
+}
+.woo-cll-header-popup {
+    background-color: #222222;
+    color: #CFCFCF;
+    height: 27px;
+    position: relative;
+    width: 100%;
+    display: inline-block;
+}
+.woo-cll-popup-container {
+  padding: 20px 35px;
+}
+.woo-cll-popup-content table.form-table {
+	margin : 15px !important;
+	width: 80% !important;	
+}
+#ww_wpsc_insert_shortcode {
+	margin: 15px;	
+}
+.woo-cll-shortcode-options {
+ 	display: none;
+}
+.woo-cll-popup-error {
+	padding:10px;
+	border:1px solid #CC0000;
+	background-color:#FFEBE8;
+	border-radius:5px;
+}
+.woo-cll-shortcodes-options,.woo-cll-popup-error{
+	display:none;
+}
+#woo_cll_products_meta thead tr th {
+	background: #f8f8f8 none repeat scroll 0 0;
+	-moz-user-select: none;
+	color: #555;
+    font-size: 11px;
+    padding: 8px;
+    text-align: left;
+}
+.woo-cll-select-box {
+	line-height : 25px;
+}
+.woo-cll-icon-select {
+	width : 250px !important;
+}
+a.woo_cll_delete_coll_item {
+    font-size: 11px;
+    text-decoration: none;
+    background-color: white;
+    padding: 0px 3px;
+    border-radius: 50%;
+    color: #999;
+    border: 1px solid;
+    height: 10px;
+    width: 10px;
+}
+a.woo_cll_delete_coll_item:hover {
+	color: #DE0A0A;
+}
+a.woo_cll_delete_coll_item:before {
+	content: "\00d7";
+    font-size: 16px;
+    vertical-align: top;
+}
+span.woo_cll_add_product_spinner {
+	width: 100%;
+	height: 100%;
+	position: absolute;
+	top: 0;
+	background-color: #FFF;
+	left: 0;
+	margin: 0;
+	background-position: center center;
+}
+.post-php .select2-dropdown,
+.post-new-php .select2-dropdown {
+	z-index: 100110;
+}
+/********** CSS for Shortcode Popup END ***********/
+#woo_cll_add_to_collection_btn_type, #woo_cll_add_to_collection_btn_type, #woo_cll_add_to_collection_link_icon, #woo_cll_sort_collection_by, #woo_cll_sort_collection_item_by, #woo_cll_no_of_col_items_list {
+	padding: 0px 6px;
+}
+.woocommerce_options_panel ._woo_cll_add_to_collection_btn_text_field .description{display: inline-block;
+    margin: 0;}
+ 
+.woo-cll-display-none {
+    display: none;
+}
+.woo-cll-collection-loader {
+    display: none;
+    float: left;
+    margin-top: 5px;
+    margin-left: 5px;
+}
+.woo-cll-success-message.woocl-error {
+    color: red;
+}
+.woo-cll-success-message.woocl-success {
+   color: #00A200;
+}
+.woo_cll_add_to_collection_error {
+    color: red;
+}
+.woo-cll-post-select-wrap {
+    width: 250px;
+    float: left;
+}
+
+.postbox .hndle .woocl-add-to-collection-title {
+	vertical-align: top;
+}
+.woo-cll-admin-product-search-width{
+	width: 250px;
+}
+.col_type_post_name_error{
+	padding:0 10px;
+}
+/* Social share destinations, laid out in two columns so the list stays short.
+   WooCommerce prefixes the row_class with wc-settings-row-, older releases do not. */
+.woocl-social-options-row td.forminp-checkbox,
+.wc-settings-row-woocl-social-options-row td.forminp-checkbox {
+	max-width: 1100px;
+	column-count: 2;
+	column-gap: 40px;
+}
+.woocl-social-options-row td.forminp-checkbox fieldset,
+.wc-settings-row-woocl-social-options-row td.forminp-checkbox fieldset {
+	margin: 0 0 10px;
+	padding: 0;
+	break-inside: avoid;
+	page-break-inside: avoid;
+}
+.woocl-social-options-row td.forminp-checkbox fieldset:last-child,
+.wc-settings-row-woocl-social-options-row td.forminp-checkbox fieldset:last-child {
+	margin-bottom: 0;
+}
+.woocl-social-options-row td.forminp-checkbox label,
+.wc-settings-row-woocl-social-options-row td.forminp-checkbox label {
+	display: block;
+	margin: 0;
+	line-height: 1.6;
+}
+.woocl-social-options-row td.forminp-checkbox p.description,
+.wc-settings-row-woocl-social-options-row td.forminp-checkbox p.description {
+	margin: 2px 0 0;
+}
+@media screen and (max-width: 782px) {
+	.woocl-social-options-row td.forminp-checkbox,
+	.wc-settings-row-woocl-social-options-row td.forminp-checkbox {
+		column-count: 1;
+	}
+}

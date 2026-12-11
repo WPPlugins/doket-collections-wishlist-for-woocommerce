@@ -1,0 +1,25 @@
+<wpml-config>   
+    <admin-texts>
+    	<key name="woo_cll_disable_user_role" />
+        <key name="woo_cll_no_of_col_items_list" />
+    	<key name="woo_cll_collection_subtitle_text" />
+    	<key name="woo_cll_add_to_collection_btn_text" />
+        <key name="woo_cll_sort_collection_by" />
+        <key name="woo_cll_sort_collection_item_by" />
+        <key name="woo_cll_add_to_collection_btn_type" />
+        <key name="woo_cll_add_to_collection_link_icon" />
+    	<key name="woo_cll_display_product_collections_text" />
+        <key name="woo_cll_collection_terminology" />
+    	<key name="woo_cll_collection_terminology_singular_text" />
+    	<key name="woo_cll_collection_terminology_plural_text" />
+    	<key name="woo_cll_view_collection_text" />
+    	<key name="woo_cll_edit_collection_text" />
+    	<key name="woo_cll_email_subject" />
+    	<key name="woo_cll_email_body" />
+    </admin-texts>
+    <custom-fields>
+        <custom-field action="translate">_woo_cll_add_to_collection_btn_text</custom-field>
+        <custom-field action="copy">_woo_cll_add_to_collection_btn_type</custom-field>
+        <custom-field action="copy">_woo_cll_add_to_collection_link_icon</custom-field>
+    </custom-fields>
+</wpml-config>    
